@@ -1,0 +1,10 @@
+{
+  "name": "sorting-screen-basic",
+  "description": "Sorts screenshots and other image files into text-only, image-led, and prominent-text folders by the role of the words. Use when organizing an image collection or refining an existing visual sort.",
+  "author": {
+    "name": "Tiziano Boccaccini"
+  },
+  "homepage": "https://www.cryptohelvetia.com/ch-labs/prompt-library/skills/sorting-screen-basic",
+  "repository": "https://github.com/MicheDada21/sorting-screen-basic",
+  "license": "MIT"
+}
